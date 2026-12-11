@@ -10,3 +10,5 @@ This mod also restricts the generation of the following: short grass, tall grass
 
 The mod should be compatible with most mods because it doesn't remove plants from the game, it only removes their generation.
 
+For Minecraft 1.21 & Minecraft 26.1 – 26.3 (Java).
+
